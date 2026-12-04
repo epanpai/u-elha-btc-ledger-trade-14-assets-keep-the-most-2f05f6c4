@@ -1,0 +1,8 @@
+__pycache__/
+out/
+competition.json
+rules.txt
+leaderboard.json
+kit.tgz
+transcripts.tar.gz
+muse-usage.jsonl
